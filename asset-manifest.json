@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Law-Firm-Web/static/css/main.8bdf2f99.css",
+    "main.js": "/Law-Firm-Web/static/js/main.fdc5d0d1.js",
+    "index.html": "/Law-Firm-Web/index.html",
+    "main.8bdf2f99.css.map": "/Law-Firm-Web/static/css/main.8bdf2f99.css.map",
+    "main.fdc5d0d1.js.map": "/Law-Firm-Web/static/js/main.fdc5d0d1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8bdf2f99.css",
+    "static/js/main.fdc5d0d1.js"
+  ]
+}
